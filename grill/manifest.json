@@ -1,5 +1,7 @@
 {
   "files": {
+    "SKILL.md": "6c4a0fa11820a8dbe3f86558becea52e9a45a555762dc5be21b04fd3e78d317b",
+    "THIRD_PARTY_NOTICES.md": "70c4addd3af27db3a77be5fce9dd9826dc4572250a43e09de37811a26b10b2f8",
     "agents/openai.yaml": "05264d3fad6aaac99a89af335d3d25dd72e2574993f64666e29728d206a7a4d0",
     "assets/templates/check-report.md": "9a9fdee8b444b924f1d319aae0db91e250a1c015e5f595c7b82ef56853f69993",
     "assets/templates/checkpoint.yaml": "226f7dae5562f2f23b21b319a83525cb6147b482fecc0c664ebd2606df9a659c",
@@ -14,8 +16,6 @@
     "references/routing.md": "788def7360b19e836d09ec16e95c1b4dd6ba5360bfca2676f0c012deed35d94b",
     "references/session-state.md": "6ad4c1497df9e380ae6791229ede3a0c9dcc2061e0dad6daacdabd0eae26a028",
     "references/updates.md": "5846b098d8a4a58836ed842e3a289e87d7a5f50ad64e2e8f0f2eebcd115dfecf",
-    "references/upstream-grilling.md": "abc1de0eca8903c08f9bf9e7a81696894e1411ea5886bb61b7cb043c5c7419ae",
-    "SKILL.md": "0ce49a6522c47ac978cf0338012c10686739b5dc36d9218b88e14546466ca5bb",
-    "THIRD_PARTY_NOTICES.md": "70c4addd3af27db3a77be5fce9dd9826dc4572250a43e09de37811a26b10b2f8"
+    "references/upstream-grilling.md": "6488064fdf80d4d3d6eb409c9eb814835f11326bdcb862705bc2dd63d0e40fec"
   }
 }

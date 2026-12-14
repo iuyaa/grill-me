@@ -2,7 +2,7 @@
 name: grill
 description: "Clarify requirements and stress-test plans through targeted questions in dependency order. Use when key gaps, ambiguities, or conflicts in a request cannot be resolved from available context or authorized investigation and require user input or a decision; when the user wants assumptions, risks, or tradeoffs challenged; when a large goal needs decomposition into dependent decisions; or when resuming or publishing a decision session or checking implementation against an approved plan."
 metadata:
-  version: "2.1.0"
+  version: "2.1.1"
 ---
 
 # Grill
